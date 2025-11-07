@@ -352,7 +352,7 @@ Y la documentación Swagger en:
 
 ## 👨‍💻 Autor
 
-**Aaron SS**  
+**Giancarlo Silva**  
 📚 Proyecto: *API REST CRUD Productos*  
 📦 Versión: `v1.0.0`  
 🧠 Lenguaje: Java 8  
